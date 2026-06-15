@@ -1,0 +1,408 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: black;
+  text-decoration: none;
+}
+
+h1 {
+  font-family: "Zen Old Mincho", serif;
+}
+
+.replacement {
+  display: flex;
+  flex-direction: row-reverse;
+}
+
+/* header */
+
+.Logo {
+  width: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  z-index: 9999;
+}
+
+.Logo a div h1 {
+  text-align: center;
+  font-size: 50px;
+  font-weight: 700;
+  color: #7ebea5;
+}
+
+.Logo a div p {
+  text-align: center;
+  font-size: 16px;
+  font-weight: 500;
+  color: #0d98ba;
+  font-family: "Libre Baskerville", serif;
+}
+
+/* nav */
+
+#navigation {
+  position: absolute;
+  height: 100vh;
+  width: 35%;
+  right: -40%;
+  top: 0;
+  background: rgba(242, 247, 247, 0.82);
+  backdrop-filter: blur(10px);
+  z-index: 9998;
+  transition: 0.5s;
+  position: fixed;
+}
+
+#navigation .nav_title {
+  padding: 50px 20px 10px;
+  margin-left: 40px;
+  width: 60%;
+  border-bottom: 2px solid #355c4d;
+}
+
+#navigation ul {
+  padding-top: 90px;
+}
+
+#navigation ul li {
+  list-style: none;
+  font-size: 22px;
+  padding-left: 30px;
+}
+
+#navigation ul li a {
+  display: block;
+  text-decoration: none;
+  color: black;
+  margin-bottom: 20px;
+  padding: 10px;
+  width: 60%;
+  border-bottom: 1px solid #6ab6ad;
+}
+
+/* ハンバーガーメニューの三本線 */
+
+#drawer-navigation {
+  display: block;
+  position: absolute;
+  top: 30px;
+  right: 30px;
+  width: 30px;
+  height: 30px;
+  z-index: 9999;
+  position: fixed;
+}
+
+#drawer-navigation .drawer-line {
+  display: block;
+  position: absolute;
+  right: 0;
+  width: 30px;
+  height: 5px;
+  background: black;
+  border-radius: 5px;
+  transition: 0.5s;
+}
+
+#drawer-navigation #line1 {
+  top: 0;
+}
+
+#drawer-navigation #line2 {
+  top: 12.5px;
+}
+
+#drawer-navigation #line3 {
+  bottom: 0;
+}
+
+/* クリック後 */
+
+.in {
+  transform: translateX(-100%);
+}
+
+#drawer-navigation .line_1 {
+  transform: translateY(12px) rotate(-45deg);
+}
+
+#drawer-navigation .line_2 {
+  opacity: 0;
+}
+
+#drawer-navigation .line_3 {
+  transform: translateY(-12px) rotate(45deg);
+}
+
+/* main */
+
+/* FV */
+
+.FV {
+  background-image: url(../images/FV.png);
+  background-position: center;
+  background-size: cover;
+  max-width: 100%;
+  height: 776px;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.FV_btn_text {
+  padding: 20px 30px;
+  background-color: #355c4d;
+  border-radius: 20px;
+}
+
+.FV_btn {
+  margin-top: 40px;
+  color: #f5f7f4;
+  z-index: 9997;
+}
+
+/* announcement */
+
+.space {
+  height: 60px;
+  background-color: #0d98ba;
+}
+
+/* concept */
+
+.concept_container {
+  display: flex;
+  height: 600px;
+}
+
+.concept_images {
+  width: 50%;
+}
+
+.concept_images img {
+  height: 100%;
+  width: 100%;
+}
+
+.concept_item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 50%;
+}
+
+.concept_box {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.concept_btn_text {
+  padding: 20px 30px;
+  border: 1px solid #355c4d;
+  border-radius: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.concept_btn {
+  margin-top: 40px;
+  color: #355c4d;
+  font-weight: 700;
+  z-index: 9997;
+}
+
+/* rules */
+
+#rules {
+  padding-top: 40px;
+  background-color: #61d0ebaa;
+}
+
+.headline {
+  font-size: 30px;
+  font-weight: 700;
+  text-align: center;
+  padding: 30px 0;
+}
+
+.rules_containeer {
+  height: 600px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+
+.rules_card {
+  height: 560px;
+  width: 450px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 3px 5px 10px;
+  background: #ffffff;
+}
+
+.rules_images {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.rules_images img {
+  height: 240px;
+  width: 350px;
+  border-radius: 30px;
+  margin-top: 20px;
+}
+
+.rules_description {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.rules_btn_text {
+  padding: 20px 30px;
+  border: 1px solid #355c4d;
+  border-radius: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.rules_btn {
+  margin-top: 0px;
+  color: #355c4d;
+  font-weight: 700;
+  z-index: 9997;
+}
+
+/* access */
+
+.access_title {
+  margin: 30px 0;
+  text-align: center;
+}
+
+.access {
+  display: flex;
+  align-items: center;
+  height: 700px;
+}
+
+.access_map {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.access_map img {
+  height: 500px;
+  width: 500px;
+}
+
+.access_text {
+  width: 40%;
+}
+
+.access_inner {
+  display: flex;
+}
+
+.access_inner dt {
+  width: 45%;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #0d98ba;
+  padding: 22px 0;
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.access_inner dd {
+  width: 60%;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #0d98ba;
+  padding: 22px 0;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.access_inner p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid #0d98ba;
+  padding: 22px 0;
+  font-size: 20px;
+  font-weight: 500;
+  width: 100%;
+}
+
+/* CTA */
+
+.CTA {
+  padding: 50px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  background-color: #f2f7f7;
+}
+
+.CTA_text {
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.CTA_btn_text {
+  padding: 30px 40px;
+  border: 1px solid #355c4d;
+  border-radius: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.CTA_btn {
+  margin-top: 0px;
+  color: #355c4d;
+  font-size: 24px;
+  font-weight: 700;
+  z-index: 9997;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  padding: 30px 0 15px;
+  background-color: #355c4d;
+  color: #f5f7f4;
+}
+
+.footer_title_sub {
+  color: rgba(245, 247, 244, 0.7);
+}
